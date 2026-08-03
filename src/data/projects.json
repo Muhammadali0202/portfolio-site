@@ -1,0 +1,23 @@
+[
+  {
+    "id": "1",
+    "title": "E-Commerce Dashboard",
+    "description": "A real-time analytics dashboard monitoring sales, inventory, and user metrics with dynamic interactive charts.",
+    "tags": ["React", "Vite", "Tailwind CSS", "Recharts"],
+    "link": "https://github.com/example/ecommerce-dashboard"
+  },
+  {
+    "id": "2",
+    "title": "Task Orchestrator",
+    "description": "A lightweight distributed workflow runner for automating background tasks and scheduled microservices.",
+    "tags": ["Node.js", "TypeScript", "Redis", "Docker"],
+    "link": "https://github.com/example/task-orchestrator"
+  },
+  {
+    "id": "3",
+    "title": "AI Content Summarizer",
+    "description": "An intuitive browser utility that extracts and summarizes long-form web content using LLM APIs.",
+    "tags": ["React", "JavaScript", "REST API", "CSS Modules"],
+    "link": "https://github.com/example/content-summarizer"
+  }
+]
