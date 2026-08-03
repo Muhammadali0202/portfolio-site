@@ -1,23 +1,23 @@
 [
   {
     "id": "1",
-    "title": "E-Commerce Dashboard",
-    "description": "A real-time analytics dashboard monitoring sales, inventory, and user metrics with dynamic interactive charts.",
-    "tags": ["React", "Vite", "Tailwind CSS", "Recharts"],
-    "link": "https://github.com/example/ecommerce-dashboard"
+    "title": "AI Customs Intelligence Platform",
+    "description": "Engineered an AI-powered customs intelligence platform that secured 2nd Place at the National AI Hackathon (Atomcamp).",
+    "tags": ["Python", "FastAPI", "AI / ML", "Next.js", "RAG Systems"],
+    "link": "https://github.com/Muhammadali0202"
   },
   {
     "id": "2",
-    "title": "Task Orchestrator",
-    "description": "A lightweight distributed workflow runner for automating background tasks and scheduled microservices.",
-    "tags": ["Node.js", "TypeScript", "Redis", "Docker"],
-    "link": "https://github.com/example/task-orchestrator"
+    "title": "PM2.5 Air Quality Forecasting",
+    "description": "Applied research project predicting multi-region PM2.5 pollution levels using LSTM neural networks and Random Forest models.",
+    "tags": ["Python", "Machine Learning", "LSTM", "Random Forest", "Data Science"],
+    "link": "https://github.com/Muhammadali0202"
   },
   {
     "id": "3",
-    "title": "AI Content Summarizer",
-    "description": "An intuitive browser utility that extracts and summarizes long-form web content using LLM APIs.",
-    "tags": ["React", "JavaScript", "REST API", "CSS Modules"],
-    "link": "https://github.com/example/content-summarizer"
+    "title": "The Career Bird",
+    "description": "Co-founded and developed an incubator startup platform at BIC IMSciences focused on career growth and student guidance.",
+    "tags": ["Next.js", "React", "MongoDB", "PostgreSQL", "Tailwind CSS"],
+    "link": "https://github.com/Muhammadali0202"
   }
 ]

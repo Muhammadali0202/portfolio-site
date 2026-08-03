@@ -13,8 +13,8 @@ export default function Navbar() {
     <header className="site-header">
       <nav className="navbar" aria-label="Main navigation">
         <div className="nav-brand">
-          <Link to="/" onClick={closeMenu} aria-label="Alex Morgan Portfolio Home">
-            Portfolio
+          <Link to="/" onClick={closeMenu} aria-label="Muhammad Ali Portfolio Home">
+            Muhammad Ali
           </Link>
         </div>
 
@@ -27,7 +27,6 @@ export default function Navbar() {
             title={`Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`}
           >
             {theme === 'dark' ? (
-              /* Sun Icon for Light Mode */
               <svg className="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                 <circle cx="12" cy="12" r="5"/>
                 <line x1="12" y1="1" x2="12" y2="3"/>
@@ -40,7 +39,6 @@ export default function Navbar() {
                 <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
               </svg>
             ) : (
-              /* Moon Icon for Dark Mode */
               <svg className="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                 <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
               </svg>
