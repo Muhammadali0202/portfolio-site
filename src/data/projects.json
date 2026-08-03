@@ -1,23 +1,42 @@
 [
   {
     "id": "1",
-    "title": "AI Customs Intelligence Platform",
-    "description": "Engineered an AI-powered customs intelligence platform that secured 2nd Place at the National AI Hackathon (Atomcamp).",
-    "tags": ["Python", "FastAPI", "AI / ML", "Next.js", "RAG Systems"],
-    "link": "https://github.com/Muhammadali0202"
+    "title": "Alchemist AI",
+    "role": "Web Developer & Web Specialist for Maintenance",
+    "description": "Full-Stack Web Developer & Web Specialist for Maintenance. Engineered real-time chat widgets, OTP authentication, Stripe checkout routes, and core maintenance for a scalable AI platform.",
+    "tags": ["Next.js", "TypeScript", "Stripe API", "MongoDB", "Maintenance Engineering"],
+    "link": "https://www.alchemistaiofficial.com/"
   },
   {
     "id": "2",
-    "title": "PM2.5 Air Quality Forecasting",
-    "description": "Applied research project predicting multi-region PM2.5 pollution levels using LSTM neural networks and Random Forest models.",
-    "tags": ["Python", "Machine Learning", "LSTM", "Random Forest", "Data Science"],
-    "link": "https://github.com/Muhammadali0202"
+    "title": "InvestPro",
+    "role": "Web Specialist for Maintenance",
+    "description": "Web Specialist for Maintenance. Responsible for system updates, performance optimization, bug fixes, and continuous maintenance of an investment analytics web platform.",
+    "tags": ["React", "Node.js", "Maintenance Engineering", "Financial Tech", "Tailwind CSS"],
+    "link": "https://investpro.website/"
   },
   {
     "id": "3",
+    "title": "AI Customs Intelligence & Agentic Platform",
+    "role": "Cloud Infrastructure & Agentic AI Specialist",
+    "description": "Responsible for cloud infrastructure deployment, agentic AI workflows, and document reasoning. Awarded 2nd Place at the National AI Hackathon (Atomcamp).",
+    "tags": ["Cloud Infrastructure", "Agentic AI", "Python", "FastAPI", "RAG Systems", "Next.js"],
+    "link": "https://github.com/Muhammadali0202/pakImportIntel"
+  },
+  {
+    "id": "4",
     "title": "The Career Bird",
-    "description": "Co-founded and developed an incubator startup platform at BIC IMSciences focused on career growth and student guidance.",
+    "role": "Co-Founder & Lead Developer",
+    "description": "Co-founded and architected a full-stack career platform incubated at BIC IMSciences providing automated student guidance and career growth workflows.",
     "tags": ["Next.js", "React", "MongoDB", "PostgreSQL", "Tailwind CSS"],
+    "link": "https://github.com/Muhammadali0202"
+  },
+  {
+    "id": "5",
+    "title": "PM2.5 Air Quality Forecasting",
+    "role": "AI Research Specialist",
+    "description": "Applied ML research system predicting multi-region PM2.5 pollution levels using LSTM neural networks and Random Forest models.",
+    "tags": ["Python", "Machine Learning", "LSTM", "Random Forest", "Data Science"],
     "link": "https://github.com/Muhammadali0202"
   }
 ]

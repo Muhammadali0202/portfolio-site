@@ -1,6 +1,8 @@
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import { ThemeProvider } from './context/ThemeContext';
 import Navbar from './components/Navbar';
+import BackgroundCanvas from './components/BackgroundCanvas';
+import CustomCursor from './components/CustomCursor';
 import Home from './pages/Home';
 import Projects from './pages/Projects';
 import About from './pages/About';
@@ -11,6 +13,8 @@ function App() {
     <ThemeProvider>
       <Router>
         <div className="app-container">
+          <CustomCursor />
+          <BackgroundCanvas />
           <Navbar />
           <div className="content-container">
             <Routes>
