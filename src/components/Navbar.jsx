@@ -12,7 +12,6 @@ export default function Navbar() {
       <nav className="navbar" aria-label="Main navigation">
         <div className="nav-brand">
           <Link to="/" onClick={closeMenu} aria-label="Muhammad Ali Portfolio Home">
-            <span className="nav-brand-logo">MA</span>
             <span>Muhammad Ali</span>
           </Link>
         </div>
