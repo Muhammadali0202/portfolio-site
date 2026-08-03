@@ -1,9 +1,11 @@
 import { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
+import { useTheme } from '../context/ThemeContext';
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const location = useLocation();
+  const { theme, toggleTheme } = useTheme();
 
   const closeMenu = () => setIsOpen(false);
 
@@ -55,6 +57,17 @@ export default function Navbar() {
               </Link>
             </li>
           </ul>
+
+          {/* Theme Mode Toggle Button */}
+          <button
+            onClick={toggleTheme}
+            className="theme-toggle-btn"
+            aria-label={`Switch to ${theme === 'dark' ? 'White / Light' : 'Dark'} Mode`}
+            type="button"
+            title={`Switch to ${theme === 'dark' ? 'White / Light' : 'Dark'} Mode`}
+          >
+            {theme === 'dark' ? '☀️' : '🌙'}
+          </button>
 
           <a
             href="https://www.linkedin.com/in/muhammad-ali-183060201/"

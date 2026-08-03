@@ -1,4 +1,4 @@
-/* Senthora.ai Design System - Dark Obsidian & Purplish-Blue Indigo Aesthetics */
+/* Senthora.ai Design System - Dark Obsidian & White Light Mode Themes */
 
 :root {
   --bg-dark: #0b090e;
@@ -30,6 +30,100 @@
   --font-body: 'Inter', -apple-system, sans-serif;
   
   --transition-smooth: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Light / White Theme Mode Overrides */
+html[data-theme='light'] {
+  --bg-dark: #f8fafc;
+  --bg-surface: #ffffff;
+  --bg-card: rgba(255, 255, 255, 0.88);
+  --bg-glass: rgba(0, 0, 0, 0.03);
+  
+  --border-subtle: rgba(99, 102, 241, 0.18);
+  --border-active: rgba(99, 102, 241, 0.5);
+  --border-glow: rgba(129, 140, 248, 0.4);
+  
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-dim: #64748b;
+  
+  --accent-glow: rgba(99, 102, 241, 0.12);
+  --accent-glow-strong: rgba(99, 102, 241, 0.25);
+  --gradient-neon: linear-gradient(135deg, #4f46e5 0%, #6366f1 50%, #818cf8 100%);
+  --gradient-btn: linear-gradient(135deg, #4f46e5 0%, #6366f1 50%, #818cf8 100%);
+}
+
+html[data-theme='light'] .site-header {
+  background-color: rgba(248, 250, 252, 0.85);
+  border-bottom-color: rgba(99, 102, 241, 0.15);
+}
+
+html[data-theme='light'] .senthora-chip-box,
+html[data-theme='light'] .statement-section,
+html[data-theme='light'] .timeline-card,
+html[data-theme='light'] .project-card,
+html[data-theme='light'] .skills-section,
+html[data-theme='light'] .contact-info-card,
+html[data-theme='light'] .contact-form-wrapper {
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 10px 35px rgba(99, 102, 241, 0.08), 0 0 20px rgba(99, 102, 241, 0.05);
+  border-color: rgba(99, 102, 241, 0.18);
+}
+
+html[data-theme='light'] .project-title,
+html[data-theme='light'] .chip-stats .value,
+html[data-theme='light'] .nav-brand a {
+  color: #0f172a;
+}
+
+html[data-theme='light'] .senthora-footer {
+  background: rgba(248, 250, 252, 0.85);
+  border-top-color: rgba(99, 102, 241, 0.15);
+}
+
+html[data-theme='light'] .footer-brand {
+  color: #0f172a;
+}
+
+html[data-theme='light'] .cursor-dot {
+  background-color: #4f46e5;
+  box-shadow: 0 0 10px #4f46e5, 0 0 18px var(--accent-indigo);
+}
+
+html[data-theme='light'] .cursor-ring {
+  border-color: rgba(99, 102, 241, 0.5);
+}
+
+html[data-theme='light'] .form-group input,
+html[data-theme='light'] .form-group textarea {
+  background: #ffffff;
+  color: #0f172a;
+  border-color: rgba(99, 102, 241, 0.2);
+}
+
+html[data-theme='light'] .btn-primary {
+  color: #ffffff;
+}
+
+/* Theme Toggle Button */
+.theme-toggle-btn {
+  background: rgba(207, 196, 255, 0.1);
+  border: 1px solid var(--border-subtle);
+  border-radius: 50%;
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: var(--transition-smooth);
+}
+
+.theme-toggle-btn:hover {
+  background: rgba(129, 140, 248, 0.2);
+  border-color: var(--border-active);
+  transform: scale(1.08);
 }
 
 /* Background Canvas Position */
@@ -248,7 +342,7 @@ a:hover {
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.15em;
-  color: var(--accent-lavender);
+  color: var(--accent-indigo);
   background: rgba(167, 139, 250, 0.12);
   border: 1px solid rgba(207, 196, 255, 0.25);
   padding: 0.35rem 0.95rem;
@@ -271,13 +365,13 @@ a:hover {
 }
 
 .gradient-text {
-  background: linear-gradient(135deg, #ffffff 20%, var(--accent-lavender) 50%, var(--accent-indigo) 80%, var(--accent-violet) 100%);
+  background: linear-gradient(135deg, var(--text-primary) 20%, var(--accent-lavender) 50%, var(--accent-indigo) 80%, var(--accent-violet) 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
 .lavender-text {
-  color: var(--accent-lavender);
+  color: var(--accent-indigo);
 }
 
 .dim-text {
@@ -326,20 +420,6 @@ a:hover {
   letter-spacing: -0.01em;
 }
 
-.nav-brand-logo {
-  width: 30px;
-  height: 30px;
-  background: linear-gradient(135deg, var(--accent-purple), var(--accent-indigo));
-  border-radius: 8px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-weight: 800;
-  font-size: 0.85rem;
-  color: var(--bg-dark);
-  box-shadow: 0 0 18px var(--accent-glow-strong);
-}
-
 .nav-actions {
   display: flex;
   align-items: center;
@@ -362,7 +442,7 @@ a:hover {
 
 .nav-links a:hover,
 .nav-links a.active {
-  color: #ffffff;
+  color: var(--text-primary);
   text-shadow: 0 0 12px var(--accent-glow-strong);
 }
 
@@ -375,13 +455,13 @@ a:hover {
   border-radius: 2rem;
   background: rgba(207, 196, 255, 0.08);
   border: 1px solid var(--border-active);
-  color: var(--accent-lavender);
+  color: var(--accent-indigo);
   transition: var(--transition-smooth);
 }
 
 .nav-cta-btn:hover {
   background: var(--gradient-btn);
-  color: var(--bg-dark);
+  color: #ffffff;
   border-color: var(--accent-lavender);
   box-shadow: 0 0 25px var(--accent-glow-strong);
 }
@@ -525,7 +605,7 @@ a:hover {
   font-size: 0.9rem;
   font-weight: 700;
   letter-spacing: 0.05em;
-  color: var(--accent-lavender);
+  color: var(--accent-indigo);
   display: flex;
   align-items: center;
   gap: 0.5rem;
@@ -560,7 +640,7 @@ a:hover {
 .stat-item .value {
   font-family: var(--font-display);
   font-weight: 600;
-  color: #ffffff;
+  color: var(--text-primary);
 }
 
 /* Statement Banner - PCB Frame */
@@ -649,13 +729,13 @@ a:hover {
 
 .btn-primary {
   background: var(--gradient-btn);
-  color: var(--bg-dark);
+  color: #ffffff;
   box-shadow: 0 4px 25px var(--accent-glow-strong);
 }
 
 .btn-primary:hover {
-  background: #ffffff;
-  color: var(--bg-dark);
+  background: var(--accent-violet);
+  color: #ffffff;
   transform: translateY(-2px);
   box-shadow: 0 8px 30px rgba(129, 140, 248, 0.4);
 }
@@ -669,7 +749,7 @@ a:hover {
 .btn-secondary:hover {
   border-color: var(--border-active);
   background: rgba(207, 196, 255, 0.08);
-  color: var(--accent-lavender);
+  color: var(--accent-indigo);
 }
 
 /* Projects Grid & Project Card */
@@ -700,7 +780,7 @@ a:hover {
 .project-title {
   font-size: 1.4rem;
   font-weight: 700;
-  color: #ffffff;
+  color: var(--text-primary);
   margin-bottom: 0.35rem;
 }
 
@@ -736,7 +816,7 @@ a:hover {
   font-size: 0.75rem;
   font-family: var(--font-display);
   font-weight: 600;
-  color: var(--accent-lavender);
+  color: var(--accent-indigo);
   background: rgba(207, 196, 255, 0.08);
   border: 1px solid var(--border-subtle);
   padding: 0.25rem 0.75rem;
@@ -754,7 +834,7 @@ a:hover {
 }
 
 .project-link:hover {
-  color: #ffffff;
+  color: var(--text-primary);
 }
 
 /* Skills Section & Badges */
@@ -827,7 +907,7 @@ a:hover {
 .form-group textarea {
   font-family: var(--font-body);
   font-size: 1rem;
-  color: #ffffff;
+  color: var(--text-primary);
   background: rgba(11, 9, 14, 0.8);
   border: 1px solid var(--border-subtle);
   border-radius: 0.75rem;
@@ -877,7 +957,7 @@ a:hover {
 .footer-brand {
   font-family: var(--font-display);
   font-weight: 700;
-  color: #ffffff;
+  color: var(--text-primary);
 }
 
 /* Mobile Responsiveness (< 900px) */
@@ -906,7 +986,7 @@ a:hover {
     top: 100%;
     left: 0;
     right: 0;
-    background: rgba(11, 9, 14, 0.95);
+    background: var(--bg-dark);
     backdrop-filter: blur(20px);
     border-bottom: 1px solid var(--border-subtle);
     flex-direction: column;
