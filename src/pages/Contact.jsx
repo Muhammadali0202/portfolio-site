@@ -8,7 +8,9 @@ export default function Contact() {
   });
 
   const [errors, setErrors] = useState({});
+  const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSubmitted, setIsSubmitted] = useState(false);
+  const [submitError, setSubmitError] = useState('');
 
   const contactInfo = {
     email: 'muhammadalisajjadakhunzada@gmail.com',
@@ -43,16 +45,45 @@ export default function Contact() {
     return newErrors;
   };
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
     const validationErrors = validate();
 
     if (Object.keys(validationErrors).length > 0) {
       setErrors(validationErrors);
-    } else {
-      setErrors({});
-      setIsSubmitted(true);
-      setFormData({ name: '', email: '', message: '' });
+      return;
+    }
+
+    setErrors({});
+    setIsSubmitting(true);
+    setSubmitError('');
+
+    try {
+      // Direct Email Dispatch via FormSubmit service
+      const response = await fetch('https://formsubmit.co/ajax/muhammadalisajjadakhunzada@gmail.com', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'Accept': 'application/json',
+        },
+        body: JSON.stringify({
+          name: formData.name,
+          email: formData.email,
+          message: formData.message,
+          _subject: `New Portfolio Inquiry from ${formData.name}`,
+        }),
+      });
+
+      if (response.ok) {
+        setIsSubmitted(true);
+        setFormData({ name: '', email: '', message: '' });
+      } else {
+        setSubmitError('Failed to dispatch email. Please try emailing directly.');
+      }
+    } catch (err) {
+      setSubmitError('Network error. Please try emailing directly.');
+    } finally {
+      setIsSubmitting(false);
     }
   };
 
@@ -106,18 +137,25 @@ export default function Contact() {
           <h2>Send a Message</h2>
           {isSubmitted ? (
             <div className="success-banner" role="alert" aria-live="polite">
-              <h2>Message Sent!</h2>
-              <p>Thank you for reaching out, Muhammad Ali will get back to you soon.</p>
+              <h2>Message Sent Directly!</h2>
+              <p>Thank you for reaching out, your message has been delivered directly to Muhammad Ali&apos;s inbox.</p>
               <button
                 type="button"
                 className="btn btn-secondary"
                 onClick={() => setIsSubmitted(false)}
+                style={{ marginTop: '1rem' }}
               >
                 Send Another Message
               </button>
             </div>
           ) : (
             <form className="contact-form" onSubmit={handleSubmit} noValidate>
+              {submitError && (
+                <div className="error-banner" style={{ color: '#ef4444', marginBottom: '1rem' }}>
+                  {submitError}
+                </div>
+              )}
+
               <div className="form-group">
                 <label htmlFor="name">Name *</label>
                 <input
@@ -181,8 +219,8 @@ export default function Contact() {
                 )}
               </div>
 
-              <button type="submit" className="btn">
-                Send Message
+              <button type="submit" className="btn btn-primary" disabled={isSubmitting}>
+                {isSubmitting ? 'Sending Email...' : 'Send Message'}
               </button>
             </form>
           )}
