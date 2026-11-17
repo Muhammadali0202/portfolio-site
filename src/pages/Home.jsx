@@ -34,7 +34,7 @@ export default function Home() {
           </h1>
 
           <p className="hero-sub">
-            Hi, I&apos;m <strong>Muhammad Ali</strong> — CS Student at IMSciences (GPA: 3.76), Co-Founder of <em>The Career Bird</em>, and 2nd Place National AI Hackathon Winner. I bridge the gap between cutting-edge Agentic AI workflows, Cloud infrastructure, and high-performance web applications.
+            Hi, I&apos;m <strong>Muhammad Ali</strong> — CS Student at IMSciences, Co-Founder of <em>The Career Bird</em>, and 2nd Place National AI Hackathon Winner. I bridge the gap between cutting-edge Agentic AI workflows, Cloud infrastructure, and high-performance web applications.
           </p>
 
           <div className="hero-actions">
@@ -73,10 +73,6 @@ export default function Home() {
               <div className="stat-item">
                 <span className="label">Institution:</span>
                 <span className="value">IMSciences, Peshawar</span>
-              </div>
-              <div className="stat-item">
-                <span className="label">Academic GPA:</span>
-                <span className="value lavender-text">3.76 / 4.00</span>
               </div>
               <div className="stat-item">
                 <span className="label">National AI Hackathon:</span>
@@ -131,9 +127,9 @@ export default function Home() {
           </div>
 
           <div className="timeline-card">
-            <span className="step-number">04 / ACADEMIC EXCELLENCE</span>
+            <span className="step-number">04 / COMPUTER SCIENCE</span>
             <h3>IMSciences, Peshawar</h3>
-            <p>Maintaining a 3.76 GPA in Computer Science specializing in Applied AI, Machine Learning, and Web Platforms.</p>
+            <p>Pursuing a BS in Computer Science specializing in Applied AI, Machine Learning, and Full-Stack Web Platforms.</p>
           </div>
         </div>
       </section>

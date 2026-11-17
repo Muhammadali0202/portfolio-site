@@ -18,7 +18,7 @@ export default function About() {
         <p className="section-kicker">ABOUT MUHAMMAD ALI</p>
         <h1>Agentic AI Engineer &amp; Full-Stack Web Developer</h1>
         <p className="bio-lead">
-          I am a Computer Science student at IMSciences, Peshawar (GPA: 3.76), specializing in <strong>Agentic AI</strong>, machine learning, and scalable web platforms. I engineer intelligent systems that solve complex real-world challenges by blending autonomous AI agent workflows with modern full-stack web architecture.
+          I am a Computer Science student at IMSciences, Peshawar, specializing in <strong>Agentic AI</strong>, machine learning, and scalable web platforms. I engineer intelligent systems that solve complex real-world challenges by blending autonomous AI agent workflows with modern full-stack web architecture.
         </p>
       </header>
 
@@ -29,7 +29,6 @@ export default function About() {
           <div className="about-card-body">
             <h3>BS in Computer Science</h3>
             <p className="institution">IMSciences, Peshawar</p>
-            <p className="gpa-badge">GPA: 3.76 / 4.00</p>
           </div>
         </div>
 

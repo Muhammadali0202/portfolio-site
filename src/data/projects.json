@@ -38,5 +38,29 @@
     "description": "Applied ML research system predicting multi-region PM2.5 pollution levels using LSTM neural networks and Random Forest models.",
     "tags": ["Python", "Machine Learning", "LSTM", "Random Forest", "Data Science"],
     "link": "https://github.com/Muhammadali0202"
+  },
+  {
+    "id": "6",
+    "title": "Local Sports Matcher",
+    "role": "Full-Stack Web Developer",
+    "description": "Developed a mobile-first local sports matchmaking app enabling players to discover nearby games via live activity beacons, browse scheduled matches, and coordinate local sports sessions.",
+    "tags": ["Next.js", "React", "TypeScript", "Tailwind CSS", "Lucide React"],
+    "link": "https://github.com/Muhammadali0202/sportsApp"
+  },
+  {
+    "id": "7",
+    "title": "TARS Foundation Website",
+    "role": "Full-Stack Web Developer",
+    "description": "Designed and developed the official web platform for TARS Foundation (Timely Aid and Relief Support), a non-profit charity organization in Peshawar supporting community relief, food distribution, and education initiatives.",
+    "tags": ["Web Development", "Responsive UI", "Non-Profit Tech", "UI/UX"],
+    "link": "https://www.tarsfoundation.org.pk/"
+  },
+  {
+    "id": "8",
+    "title": "BFest Legacy (Business Fest)",
+    "role": "Full-Stack Web Developer",
+    "description": "Built the full-stack event and startup showcase platform for IMSciences Business Fest, featuring an exhibitor directory, real-time leaderboard, Campus TV stage display, sponsor marquee, and role-based evaluation panels.",
+    "tags": ["Next.js", "React", "TypeScript", "MongoDB", "Mongoose"],
+    "link": "https://github.com/Muhammadali0202/bFestLegacy"
   }
 ]
